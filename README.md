@@ -119,7 +119,7 @@ Regulile și lexiconul acoperă cazurile demonstrate, cu aproximări pentru împ
 
 Fiecare morph target definește un set de deplasări ale vârfurilor. În fiecare cadru, motorul adună la poziția neutră deplasările înmulțite cu ponderile afișate. Tranzițiile directe schimbă ponderea la granița fonemului. Tranzițiile interpolate folosesc o curbă `smoothstep` centrată pe aceeași graniță. Lungimea ferestrei depinde de durata fonemelor vecine și are maximum 33 ms pe fiecare parte.
 
-![Inspectorul de viseme cu poziția A / O și măsurătorile unei probe Ollama](inspector-viseme.jpg)
+![Avatarul umanoid actual, cu voce Piper Mihai și inspectorul de viseme în poziția A / O](inspector-viseme.jpg)
 
 ## Protocol de măsurare
 
